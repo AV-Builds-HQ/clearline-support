@@ -1,0 +1,23 @@
+// The questions on the help page. Search engines get the same list (Document.jsx).
+export const FAQ = [
+  ['How do I play?',
+    'Tap an arrow and it slides out the way it points. It can only leave if nothing is in front of it. Clear every arrow to win. A blocked tap costs one heart.'],
+  ["I'm stuck",
+    'Every level can be solved. Hold an arrow to see its path, or use a hint. On big boards, pinch to zoom and double-tap to fit the board again.'],
+  ['How do I get coins and hints?',
+    'You earn coins by playing, and both come from daily gifts and quests. You can swap coins for hints and themes in the shop. There is nothing to buy with real money.'],
+  ['How do I stop reminders?',
+    'Open the game, tap the gear, and turn off Reminders.'],
+  ['Will I lose my progress if I lose my phone?',
+    'Not if you connect Google Play Games (Android) or Game Center (iPhone). Tap the gear, then "Your account", then "Connect". Sign in to the same one on your new phone and your progress comes back. If you play as a guest and lose your phone, we cannot bring your progress back.'],
+  ['How do I move to a new phone?',
+    'This also works between Android and iPhone. On the old phone, tap the gear, "Your account", then "Move to another phone" to get a code. On the new phone, open the same screen, tap "I have a code" and type it in. A code works once, for 10 minutes. Progress on both phones is joined.'],
+  ['How do the rankings work?',
+    'Everyone gets the same daily challenge. Fewest mistakes comes first, then the fastest time. Both count from the moment you first start that day, so trying again does not reset them, and the clock keeps running while the game is closed. Over a week, players who finished more days come first.'],
+  ['Why was my game not ranked?',
+    'You need an internet connection when you start the daily challenge, and the latest version of the game. If the connection drops before you finish, the game sends your result later, but the clock runs until then.'],
+  ['Can I change my player name?',
+    'Yes. After you finish a daily challenge, open "Ranks" and tap "Give me another name". Names are made by us, so nobody can put anything unkind in them.'],
+  ['How do I delete my data?',
+    'Tap the gear, "Your account", then "Delete my data". This removes everything from our server and your phone and cannot be undone. Deleting only the game does not delete your account.'],
+];
