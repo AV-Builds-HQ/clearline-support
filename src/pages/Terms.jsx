@@ -9,7 +9,7 @@ export default function Terms() {
       <h2>The licence</h2>
       <p>If you downloaded Clearline from the Apple App Store, your use of it is covered by <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple's Standard Licensed Application End User License Agreement</a>. If you downloaded it from another store, that store's standard terms for apps apply. The points below add to those terms and do not replace them.</p>
       <h2>Coins, hints and themes</h2>
-      <p>Coins, hints, themes and other rewards in the game are earned by playing. They cannot be bought with real money, have no money value, and cannot be exchanged, sold or moved to another person.</p>
+      <p>Coins, hints, themes and other rewards in the game are earned by playing or, in versions with ads, by watching an ad. They cannot be bought with real money, have no money value, and cannot be exchanged, sold or moved to another person.</p>
       <h2>Your progress</h2>
       <p>Your progress is saved on your device and, when you are online, on our server. If you play as a guest and delete the game or lose your device, your progress may not be recoverable. Connect Google Play Games or Game Center to protect it.</p>
       <h2>Fair use</h2>

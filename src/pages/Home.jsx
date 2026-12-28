@@ -130,7 +130,7 @@ export default function Home() {
 
       <section className="calm">
         <dl>
-          <div><dt><Words>No ads</Words></dt><dd><Words>Nothing pops up between you and the next board.</Words></dd></div>
+          <div><dt><Words>Room to think</Words></dt><dd><Words>No clock on the levels, and no ad ever interrupts a board.</Words></dd></div>
           <div><dt><Words>Plays offline</Words></dt><dd><Words>On a train or a plane, the levels are all there. Only the rankings need a connection.</Words></dd></div>
           <div><dt><Words>Nothing to buy</Words></dt><dd><Words>You get coins, hints and themes by playing, never with money.</Words></dd></div>
         </dl>
